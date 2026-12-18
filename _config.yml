@@ -469,6 +469,12 @@ team:
     website: https://inferstellar.ai
     bio: Hadi is a PhD student at the University of Cambridge, co-supervised by Miles Cranmer and Neil Lawrence. His research focuses on developing foundation models that learn physically meaningful representations of astronomical and physical systems. Within Polymathic AI, he works on connecting simulations and observations through shared latent representations, with applications to galaxy evolution, large sky surveys, and cosmology. More broadly, he is interested in how expressive AI models can support reliable scientific inference while remaining grounded in physical and methodological principles. Before Cambridge, he worked on machine learning for astrophysics at Mila with Laurence Perreault-Levasseur. Outside research, he enjoys hiking, scuba diving, and watching birds behave like tiny dinosaurs.
 
+  - full_name: Rachel C. Zhang
+    tagline:
+    avatar: rachel_zhang.png
+    website: https://astroautomata.com/#team
+    bio: Rachel Zhang is a PhD student at the Department of Applied Mathematics and Theoretical Physics (DAMTP), University of Cambridge. She is interested in the development of scientific foundation models for the physical sciences more broadly, with an emphasis on interpretability. She received her BS in Physics from MIT and her MS in Astronomy from Northwestern.
+
 
   # - full_name: Tiberiu Tesileanu
   #   avatar: tiberiu_tesileanu.jpg
@@ -561,12 +567,6 @@ collaborators:
     avatar: 
     mini-avatar: sebastian_wagner-carena.png
     website: https://www.simonsfoundation.org/people/sebastian-wagner-carena/
-    bio:
-  
-  - full_name: Rachel C. Zhang
-    avatar: 
-    mini-avatar: rachel_zhang.png
-    website: https://astroautomata.com/#team
     bio:
 
 
